@@ -1,0 +1,23 @@
+We are going to ingest your OSPF/BGP guides like a knowledge base.
+
+
+Each chunk must have:
+
+        logical boundary (section / subsection)
+        document metadata
+        extracted entities (OSPF, area, neighbor, route, policy, etc.)
+        relationships (for graph later)
+        clean text
+
+Each entry should look like this 
+
+
+{
+  "chunk_id": "...",
+  "doc_id": "ospf_user_guide",
+  "section": "Configuring OSPF Stub Areas",
+  "subsection": "Example Configuration",
+  "entities": ["OSPF", "stub area", "area 0.0.0.1"],
+  "text": "...",
+  "source": "page 143"
+}

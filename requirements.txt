@@ -1,0 +1,12 @@
+langchain 
+llama-index 
+sentence-transformers 
+chromadb 
+elasticsearch 
+rank-bm25 
+networkx 
+pydantic 
+fastapi 
+uvicorn 
+python-dotenv 
+tiktoken 
