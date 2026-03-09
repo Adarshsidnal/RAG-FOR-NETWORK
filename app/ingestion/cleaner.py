@@ -8,8 +8,15 @@ def remove_in_this_section_block(text: str) -> str:
 
 def remove_toc_lines(text: str) -> str:
     lines = text.split("\n")
-    cleaned = [l for l in lines if "|" not in l]
+    cleaned = []
+
+    for line in lines:
+        if re.search(r"\|\s*\d+", line):
+            continue
+        cleaned.append(line)
+
     return "\n".join(cleaned)
+
 
 
 
